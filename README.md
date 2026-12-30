@@ -24,7 +24,9 @@ It is a fan recreation of [Rive's Bicycle Kicks demo](https://bicycle-kicks-e179
 | `A` | Lob | Switch player |
 | `Space` | Burst | Burst |
 
-Hold `D` while the ball is in the air for a bicycle kick.
+Hold `D` while the ball is in the air for a bicycle kick. A ring closes on the ball as you jump: tap `D` again as it shuts for a **perfect** kick, which is faster and lower-risk. Missing the tap costs nothing.
+
+Passes completed in a row add up to 10% shot power and widen the golden zone on the power bar. Losing the ball resets the run.
 
 ## Run it locally
 
