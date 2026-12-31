@@ -28,6 +28,8 @@ Hold `D` while the ball is in the air for a bicycle kick. A ring closes on the b
 
 Passes completed in a row add up to 10% shot power and widen the golden zone on the power bar. Losing the ball resets the run.
 
+**Screen effects** in the pause menu turns the camera shake and bright flashes off. It starts off on a device set to reduce motion.
+
 ## Run it locally
 
 There is no build step. Serve the folder and open it in a browser:

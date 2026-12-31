@@ -8,7 +8,7 @@ const DEF = {
   teal: { pass: 'KeyF', shoot: 'KeyG', through: 'KeyY', dash: 'KeyH', lob: 'KeyT', run: 'KeyQ', up: 'KeyW', down: 'KeyS', left: 'KeyA', right: 'KeyD' },
   orange: { pass: 'KeyJ', shoot: 'KeyK', through: 'KeyU', dash: 'KeyL', lob: 'KeyI', run: 'KeyO', up: 'ArrowUp', down: 'ArrowDown', left: 'ArrowLeft', right: 'ArrowRight' } };
 const load = () => { try { return JSON.parse(localStorage.getItem('bk.v1')) || {}; } catch { return {}; } };
-export const store = { night: false, mute: false, size: 3, view: 0, style: '2d', stick: 'Left', btn: 'Regular', star: 0, ...load() };
+export const store = { night: false, mute: false, size: 3, view: 0, style: '2d', stick: 'Left', btn: 'Regular', star: 0, fx: !globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches, ...load() };
 export const save = () => { try { localStorage.setItem('bk.v1', JSON.stringify(store)); } catch {} };
 export const keys = { solo: { ...DEF.solo, ...store.keys?.solo }, teal: { ...DEF.teal, ...store.keys?.teal }, orange: { ...DEF.orange, ...store.keys?.orange } };
 const keep = () => { store.keys = keys; save(); };
